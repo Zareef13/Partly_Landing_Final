@@ -1,0 +1,10 @@
+project_id = "brgrrvemcjwryehhiiij"
+
+[functions.waitlist]
+verify_jwt = false
+
+[functions.demo-booked]
+verify_jwt = false
+
+[functions.demo-reminder]
+verify_jwt = false
